@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Beast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topbar topbar--claro" id="topbar">
+
+        <nav class="nav-left">
+            <a href="javascript:void(0)" data-seccion="inicio">Inicio</a>
+            <a href="javascript:void(0)" data-seccion="categorias">Categorías</a>
+            <a href="javascript:void(0)" data-seccion="sobre-nosotros">Sobre nosotros</a>
+        </nav>
+
+        <div class="logo">
+            <img id="logo" src="assets/images/logo-rojo.png" alt="Street Beast">
+        </div>
+
+        <div class="nav-right">
+            <div class="search-box">
+                <img id="icono-buscar" src="assets/images/icono-buscar-rojo.png" alt="" class="search-icon">
+                <input type="text" placeholder="Buscar">
+            </div>
+            <img id="icono-favoritos" src="assets/images/icono-favoritos-rojo.png" alt="Favoritos">
+            <img id="icono-carrito"   src="assets/images/icono-carrito-rojo.png"   alt="Carrito">
+        </div>
+
+    </header>
+
+
+    <!-- ── INICIO ── -->
+    <div id="inicio" class="pagina activa">
+        <main class="hero">
+            <img src="assets/images/hero-inicio.jpg" alt="Street Beast">
+            <div class="hero-content">
+                <h1>Novedades</h1>
+                <a href="javascript:void(0)" data-seccion="categorias">Compra ya</a>
+            </div>
+        </main>
+    </div>
+
+
+    <!-- ── CATEGORÍAS ── -->
+    <div id="categorias" class="pagina">
+
+        <section class="banners">
+            <div class="banner-item">
+                <img src="assets/images/banner-1.jpg" alt="Streetwear" loading="lazy">
+            </div>
+            <div class="banner-item">
+                <img src="assets/images/banner-2.jpg" alt="Streetwear" loading="lazy">
+            </div>
+            <div class="banner-item">
+                <img src="assets/images/banner-3.jpg" alt="Streetwear" loading="lazy">
+            </div>
+        </section>
+
+        <section class="titulo-seccion">
+            <h2>Categorías</h2>
+        </section>
+
+        <section class="categorias">
+
+            <div class="categoria-card">
+                <div class="circulo">
+                    <img src="assets/images/categoria-sudaderas.jpeg" alt="Sudaderas" loading="lazy">
+                </div>
+                <h3>Sudaderas</h3>
+            </div>
+
+            <div class="categoria-card">
+                <div class="circulo">
+                    <img src="assets/images/categoria-camisetas.jpeg" alt="Camisetas" loading="lazy">
+                </div>
+                <h3>Camisetas</h3>
+            </div>
+
+            <div class="categoria-card">
+                <div class="circulo">
+                    <img src="assets/images/categoria-accesorios.jpeg" alt="Accesorios" loading="lazy">
+                </div>
+                <h3>Accesorios</h3>
+            </div>
+
+            <div class="categoria-card">
+                <div class="circulo">
+                    <img src="assets/images/categoria-zapatillas.jpeg" alt="Zapatillas" loading="lazy">
+                </div>
+                <h3>Zapatillas</h3>
+            </div>
+
+            <div class="categoria-card">
+                <div class="circulo">
+                    <img src="assets/images/banner-2.jpg" alt="Pantalones" loading="lazy">
+                </div>
+                <h3>Pantalones</h3>
+            </div>
+
+            <div class="categoria-card">
+                <div class="circulo">
+                    <img src="assets/images/banner-3.jpg" alt="Chaquetas" loading="lazy">
+                </div>
+                <h3>Chaquetas</h3>
+            </div>
+
+        </section>
+
+        <section class="titulo-seccion">
+            <h2>Más vendidos</h2>
+        </section>
+
+        <section class="productos">
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="assets/images/categoria-sudaderas.jpeg" alt="Sudadera Beast Logo" loading="lazy">
+                </div>
+                <div class="producto-info">
+                    <h3>Sudadera Beast Logo</h3>
+                    <span class="precio">59,99 €</span>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="assets/images/categoria-camisetas.jpeg" alt="Camiseta Street" loading="lazy">
+                </div>
+                <div class="producto-info">
+                    <h3>Camiseta Street</h3>
+                    <span class="precio">34,99 €</span>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="assets/images/categoria-accesorios.jpeg" alt="Pack Accesorios" loading="lazy">
+                </div>
+                <div class="producto-info">
+                    <h3>Pack Accesorios</h3>
+                    <span class="precio">24,99 €</span>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="assets/images/categoria-zapatillas.jpeg" alt="Zapatillas Urban" loading="lazy">
+                </div>
+                <div class="producto-info">
+                    <h3>Zapatillas Urban</h3>
+                    <span class="precio">89,99 €</span>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="assets/images/banner-1.jpg" alt="Gorra Beast" loading="lazy">
+                </div>
+                <div class="producto-info">
+                    <h3>Gorra Beast</h3>
+                    <span class="precio">19,99 €</span>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="assets/images/banner-2.jpg" alt="Pantalón Cargo" loading="lazy">
+                </div>
+                <div class="producto-info">
+                    <h3>Pantalón Cargo</h3>
+                    <span class="precio">74,99 €</span>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="assets/images/banner-3.jpg" alt="Chaqueta Street" loading="lazy">
+                </div>
+                <div class="producto-info">
+                    <h3>Chaqueta Street</h3>
+                    <span class="precio">119,99 €</span>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="assets/images/categoria-accesorios.jpeg" alt="Set Accesorios Pro" loading="lazy">
+                </div>
+                <div class="producto-info">
+                    <h3>Set Accesorios Pro</h3>
+                    <span class="precio">44,99 €</span>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="assets/images/categoria-sudaderas.jpeg" alt="Hoodie Oversize" loading="lazy">
+                </div>
+                <div class="producto-info">
+                    <h3>Hoodie Oversize</h3>
+                    <span class="precio">64,99 €</span>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="assets/images/categoria-camisetas.jpeg" alt="Camiseta Oversize" loading="lazy">
+                </div>
+                <div class="producto-info">
+                    <h3>Camiseta Oversize</h3>
+                    <span class="precio">39,99 €</span>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="assets/images/categoria-zapatillas.jpeg" alt="Zapatillas Beast Pro" loading="lazy">
+                </div>
+                <div class="producto-info">
+                    <h3>Zapatillas Beast Pro</h3>
+                    <span class="precio">99,99 €</span>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="assets/images/banner-2.jpg" alt="Jogger Beast" loading="lazy">
+                </div>
+                <div class="producto-info">
+                    <h3>Jogger Beast</h3>
+                    <span class="precio">54,99 €</span>
+                    <button class="btn-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- ── SOBRE NOSOTROS ── -->
+    <div id="sobre-nosotros" class="pagina">
+        <main class="sobre-layout">
+
+            <section class="columna-imagen">
+                <img src="assets/images/sobre-nosotros-foto.jpeg" alt="Street Beast" loading="lazy">
+                <div class="eslogan">
+                    <p>Somos calle.</p>
+                    <p>Somos instinto.</p>
+                    <p>Somos comunidad.</p>
+                </div>
+            </section>
+
+            <section class="columna-texto">
+
+                <h1>Sobre nosotros</h1>
+
+                <div class="separador"></div>
+
+                <div class="contenido-principal">
+
+                    <div class="texto-descripcion">
+                        <p>
+                            Street Beast nace de la calle, del ruido, del movimiento constante
+                            y de la necesidad de expresarse sin pedir permiso. Somos una marca
+                            de ropa urbana creada para quienes viven la ciudad como un terreno
+                            de juego, un lienzo y una batalla diaria por la identidad.
+                        </p>
+                        <p>
+                            Creemos en la fuerza del estilo como lenguaje. Cada prenda está
+                            pensada para resistir el ritmo de la calle y, al mismo tiempo,
+                            destacar. Diseñamos con actitud, inspirados en la cultura urbana,
+                            el hip-hop, el skate, el arte callejero y la energía cruda de
+                            quienes no siguen reglas, las crean.
+                        </p>
+                        <p>
+                            En Street Beast no vestimos modas pasajeras: vestimos carácter.
+                            Apostamos por siluetas cómodas, materiales de calidad y diseños
+                            que transmiten poder, libertad y autenticidad. Nuestra ropa no
+                            te cambia, amplifica quién eres.
+                        </p>
+                        <p>
+                            Street Beast no es solo lo que llevas puesto, es cómo caminas,
+                            cómo miras y cómo ocupas tu espacio.
+                        </p>
+                    </div>
+
+                    <div class="logo-vertical">
+                        <img src="assets/images/logo-vertical.png" alt="">
+                    </div>
+
+                </div>
+
+                <div class="contacto">
+                    <div class="contacto-item">
+                        <img src="assets/images/icono-ubicacion.png" alt="Ubicación" loading="lazy">
+                        <span>C/ Fernando Flow 6</span>
+                    </div>
+                    <a class="contacto-item" href="tel:666666666">
+                        <img src="assets/images/icono-telefono.png" alt="Teléfono" loading="lazy">
+                        <span>666 666 666</span>
+                    </a>
+                    <a class="contacto-item" href="https://instagram.com/streetbeast" target="_blank" rel="noopener">
+                        <img src="assets/images/icono-instagram.png" alt="Instagram" loading="lazy">
+                        <span>streetbeast</span>
+                    </a>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-principal">
+
+            <div class="footer-marca">
+                <img src="assets/images/logo-rojo.png" alt="Street Beast">
+                <p>Somos calle. Somos instinto.<br>Somos comunidad.</p>
+            </div>
+
+            <nav class="footer-nav">
+                <h4>Navegación</h4>
+                <a href="javascript:void(0)" data-seccion="inicio">Inicio</a>
+                <a href="javascript:void(0)" data-seccion="categorias">Categorías</a>
+                <a href="javascript:void(0)" data-seccion="sobre-nosotros">Sobre nosotros</a>
+            </nav>
+
+            <div class="footer-contacto">
+                <h4>Contacto</h4>
+                <span>C/ Fernando Flow 6</span>
+                <a href="tel:666666666">666 666 666</a>
+                <a href="https://instagram.com/streetbeast" target="_blank" rel="noopener">@streetbeast</a>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Street Beast. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+
+    <script>
+        const temas = {
+            'inicio': {
+                topbar:    'claro',
+                logo:      'logo-rojo.png',
+                buscar:    'icono-buscar-rojo.png',
+                favoritos: 'icono-favoritos-rojo.png',
+                carrito:   'icono-carrito-rojo.png',
+                titulo:    'Street Beast'
+            },
+            'categorias': {
+                topbar:    'oscuro',
+                logo:      'logo-negro.png',
+                buscar:    'icono-buscar.png',
+                favoritos: 'icono-favoritos.png',
+                carrito:   'icono-carrito.png',
+                titulo:    'Street Beast - Categorías'
+            },
+            'sobre-nosotros': {
+                topbar:    'oscuro',
+                logo:      'logo-negro.png',
+                buscar:    'icono-buscar.png',
+                favoritos: 'icono-favoritos.png',
+                carrito:   'icono-carrito.png',
+                titulo:    'Street Beast - Sobre nosotros'
+            }
+        };
+
+        function mostrar(seccion) {
+            document.querySelectorAll('.pagina').forEach(p => p.classList.remove('activa'));
+            document.getElementById(seccion).classList.add('activa');
+
+            const t = temas[seccion];
+            const base = 'assets/images/';
+
+            document.getElementById('topbar').className    = `topbar topbar--${t.topbar}`;
+            document.getElementById('logo').src            = base + t.logo;
+            document.getElementById('icono-buscar').src    = base + t.buscar;
+            document.getElementById('icono-favoritos').src = base + t.favoritos;
+            document.getElementById('icono-carrito').src   = base + t.carrito;
+            document.title                                 = t.titulo;
+
+            document.querySelectorAll('.nav-left [data-seccion]').forEach(a => a.classList.remove('activo'));
+            const enlaceActivo = document.querySelector(`.nav-left [data-seccion="${seccion}"]`);
+            if (enlaceActivo) enlaceActivo.classList.add('activo');
+
+            window.scrollTo(0, 0);
+        }
+
+        document.querySelectorAll('[data-seccion]').forEach(enlace => {
+            enlace.addEventListener('click', () => mostrar(enlace.dataset.seccion));
+        });
+
+        mostrar('inicio');
+    </script>
+
+</body>
+</html>
